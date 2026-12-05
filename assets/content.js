@@ -12,4 +12,23 @@
  fetch('./content.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Content not available');return r.json();}).then(all=>{const c=all[key]||{};document.querySelectorAll('[data-edit]').forEach(e=>{if(typeof c[e.dataset.edit]==='string')e.textContent=c[e.dataset.edit];});document.querySelectorAll('[data-list]').forEach(e=>{const value=c[e.dataset.list]?.[Number(e.dataset.index)];if(typeof value==='string')e.textContent=value;});document.querySelectorAll('[data-image]').forEach(e=>{const value=c[e.dataset.image];if(typeof value==='string'&&/^https:\/\//i.test(value)&&e.getAttribute('src')!==value){e.hidden=false;e.src=value;}});if(/^#[0-9a-f]{6}$/i.test(c.accent||'')){document.documentElement.style.setProperty('--accent',c.accent);document.body.style.setProperty('--accent',c.accent);}if(key==='index'){document.querySelectorAll('a.project').forEach(a=>{const project=a.getAttribute('href')?.split('.')[0];const brand=all[project]?.brand;if(typeof brand==='string'){const label=a.querySelector('.preview-name');if(label)label.textContent=brand;const caption=a.querySelector('.project-caption span');if(caption)caption.textContent=brand+' — full website concept';}});const footer=document.querySelector('footer .wordmark');if(footer&&typeof c.brand==='string')footer.textContent=c.brand;}if(choices.length)pick(current);}).catch(()=>{});
 })();
 
-document.querySelectorAll('.preview-stage').forEach(stage=>{const frame=stage.querySelector('iframe');const fit=()=>{const scale=stage.clientWidth/1120;frame.style.transform='scale('+scale+')';frame.style.height=Math.max(800,stage.clientHeight/Math.max(.01,scale))+'px';};fit();if('ResizeObserver' in window)new ResizeObserver(fit).observe(stage);else window.addEventListener('resize',fit);});
+// Render each live preview at desktop proportions, then scale once to fit its card.
+document.querySelectorAll('.preview-stage').forEach(function(stage){
+  var frame=stage.querySelector('iframe');
+  if(!frame)return;
+  function fit(){
+    var width=stage.clientWidth,height=stage.clientHeight;
+    if(!width||!height)return;
+    var base=1120,scale=width/base;
+    frame.style.width=base+'px';
+    frame.style.maxWidth='none';
+    frame.style.minWidth=base+'px';
+    frame.style.height=Math.ceil(height/scale)+'px';
+    frame.style.transformOrigin='0 0';
+    frame.style.transform='scale('+scale+')';
+  }
+  fit();
+  if('ResizeObserver' in window)new ResizeObserver(fit).observe(stage);
+  window.addEventListener('resize',fit);
+  frame.addEventListener('load',fit);
+});
