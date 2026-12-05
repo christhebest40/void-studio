@@ -1,0 +1,1 @@
+document.querySelectorAll('form').forEach(form=>form.addEventListener('submit',async e=>{e.preventDefault();const brief=[...new FormData(form)].map(([k,v])=>k+': '+v).join('\n');const status=form.querySelector('[role=status]');try{await navigator.clipboard.writeText(brief);status.textContent='Inquiry copied. Share it with the business.';}catch{status.textContent=brief;}}));
