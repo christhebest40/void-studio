@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Metallic abstract sculpture illustration">
+<defs>
+<linearGradient id="metal" x1=".12" y1="0" x2=".83" y2="1"><stop stop-color="#14202e"/><stop offset=".12" stop-color="#536d8a"/><stop offset=".23" stop-color="#c2d9e9"/><stop offset=".29" stop-color="#f3faff"/><stop offset=".36" stop-color="#63809e"/><stop offset=".48" stop-color="#1b2b3d"/><stop offset=".59" stop-color="#080e19"/><stop offset=".68" stop-color="#55708b"/><stop offset=".76" stop-color="#c2e0f5"/><stop offset=".84" stop-color="#425978"/><stop offset="1" stop-color="#0c1521"/></linearGradient>
+<linearGradient id="inner" x1="0" y1=".25" x2="1" y2=".8"><stop stop-color="#02050b"/><stop offset=".34" stop-color="#102334"/><stop offset=".58" stop-color="#7199b8"/><stop offset=".68" stop-color="#d2e8f7"/><stop offset=".79" stop-color="#27415c"/><stop offset="1" stop-color="#050a12"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#7aabd0" stop-opacity=".22"/><stop offset="1" stop-color="#7aabd0" stop-opacity="0"/></radialGradient>
+<filter id="shadow" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<ellipse cx="465" cy="337" rx="388" ry="300" fill="url(#halo)"/>
+<ellipse cx="455" cy="604" rx="240" ry="25" fill="#000" opacity=".7" filter="url(#shadow)"/>
+<g transform="rotate(-17 450 350)">
+<path fill="url(#inner)" d="M451 94C615 94 748 215 744 357C741 483 625 579 475 579C310 579 160 481 153 343C145 208 285 94 451 94ZM447 192C335 192 245 259 251 349C257 435 351 486 464 482C564 478 652 427 652 345C651 255 556 192 447 192Z" fill-rule="evenodd"/>
+<path fill="url(#metal)" d="M435 76C608 68 738 179 733 319C728 451 607 554 454 557C284 562 145 458 142 321C138 191 268 84 435 76ZM446 188C333 190 246 247 245 330C244 414 346 477 458 472C574 467 641 404 640 321C639 242 557 186 446 188Z" fill-rule="evenodd"/>
+<path d="M155 286C181 168 295 94 431 88C564 83 666 135 709 230" fill="none" stroke="#c2e4ff" stroke-opacity=".65" stroke-width="3"/>
+<path d="M247 330C251 422 354 483 459 477C551 472 609 431 628 382" fill="none" stroke="#d4edff" stroke-opacity=".55" stroke-width="2"/>
+<path d="M173 412C230 506 353 550 455 548C563 548 657 490 698 423" fill="none" stroke="#02060c" stroke-opacity=".8" stroke-width="5"/>
+</g></svg>
