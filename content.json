@@ -1,13 +1,14 @@
 {
   "index": {
     "brand": "VOID®",
-    "headline": "Beyond",
-    "headline2": "the screen.",
-    "subtitle": "Independent digital studio creating immersive websites, interactive experiences and expressive digital brands.",
-    "workTitle": "Enter the work.",
-    "workDescription": "Three independent concept websites. Explore their full experiences, not just their 3D models.",
-    "contactTitle": "Something extraordinary.",
-    "accent": "#c6ffdd"
+    "headline": "Your business.",
+    "headline2": "A better website.",
+    "subtitle": "Custom websites that make your business easier to discover, understand and contact. Built around your brand, with interactive 3D when it fits.",
+    "workTitle": "See what we can build.",
+    "workDescription": "Explore three complete demo websites. Imagine your own brand in a design like these.",
+    "contactTitle": "Tell us about your business.",
+    "accent": "#c6ffdd",
+    "contactDescription": "Start with a simple project brief. You can review it before sharing it with the studio."
   },
   "velocity": {
     "brand": "VELOCITY",
