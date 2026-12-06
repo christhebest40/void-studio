@@ -1,14 +1,14 @@
 {
   "index": {
-    "brand": "VOID®",
-    "headline": "Your business.",
-    "headline2": "A better website.",
-    "subtitle": "Custom websites that make your business easier to discover, understand and contact. Built around your brand, with interactive 3D when it fits.",
-    "workTitle": "See what we can build.",
-    "workDescription": "Explore three complete demo websites. Imagine your own brand in a design like these.",
-    "contactTitle": "Tell us about your business.",
-    "accent": "#B8A5FF",
-    "contactDescription": "Start with a simple project brief. You can review it before sharing it with the studio."
+    "brand": "VOID Studio",
+    "headline": "Websites for",
+    "headline2": "your business.",
+    "subtitle": "I design and build websites for businesses, from simple service sites to interactive 3D experiences.",
+    "workTitle": "Selected work",
+    "workDescription": "Explore the live demos. Each is a complete concept website, not a paid client project.",
+    "contactTitle": "Have a project in mind?",
+    "accent": "#2448D8",
+    "contactDescription": "Tell me what your business needs. Use the form to prepare a brief you can share with me."
   },
   "velocity": {
     "brand": "VELOCITY",
